@@ -7,6 +7,10 @@
 **/android/local.properties
 **/.flutter-plugins-dependencies
 *.cache.dill*
+Source-Code/.env.local
+Source-Code/.env.*.local
+Source-Code/node_modules/
+Source-Code/dist/
 
 # Session logs stay local; the folder is kept via .gitkeep
 *.log
